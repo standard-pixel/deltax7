@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="description" content="DELTAX6 — an independent digital experience exploring form, color, and motion.">
+    <meta property="og:title" content="DELTAX6 — Beyond the ordinary">
+    <meta property="og:description" content="An independent digital experience exploring form, color, and motion.">
+    <meta property="og:type" content="website">
+    <title>{% block title %}DELTAX6 — Beyond the ordinary{% endblock %}</title>
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.svg') }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script type="importmap" nonce="{{ g.csp_nonce }}">
+      {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.183.0/examples/jsm/"}}
+    </script>
+    <script defer nonce="{{ g.csp_nonce }}" src="{{ url_for('static', filename='vendor/gsap.min.js') }}"></script>
+    <script defer nonce="{{ g.csp_nonce }}" src="{{ url_for('static', filename='vendor/ScrollTrigger.min.js') }}"></script>
+    <script defer nonce="{{ g.csp_nonce }}" src="{{ url_for('static', filename='js/animations.js') }}"></script>
+    <script defer nonce="{{ g.csp_nonce }}" src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script type="module" nonce="{{ g.csp_nonce }}" src="{{ url_for('static', filename='js/three-scene.js') }}"></script>
+  </head>
+  <body>
+    <div class="intro" aria-hidden="true">
+      <span>DELTAX6</span>
+      <i></i>
+      <small>FORM / MOTION / POSSIBILITY</small>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="DELTAX6 home" data-magnetic>
+        <span>DELTA</span><b>X</b><span>6</span><i></i>
+      </a>
+
+      <nav class="primary-nav" id="primary-menu" aria-label="Main navigation">
+        <a href="#home" data-cursor="HOME">Home</a>
+        <a href="#work" data-cursor="WORK">Work</a>
+        <a href="#playground" data-cursor="PLAY">Playground</a>
+        <a href="#about" data-cursor="ABOUT">About</a>
+        <a href="#contact" data-cursor="CONTACT" class="nav-contact">Contact <span>↗</span></a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main-content">
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-mark" href="#home">DELTAX6<span>®</span></a>
+      <p>Independent project / Open-ended by design.</p>
+      <div class="footer-contact" aria-label="Contact links">
+        <a href="mailto:tellahian@gmail.com">tellahian@gmail.com</a>
+        <a href="https://wa.me/254769706921?text=Hello%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp +254 769 706 921</a>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Back to top ↑</a>
+        <span>© {{ current_year }}</span>
+      </div>
+    </footer>
+
+    <div class="custom-cursor" aria-hidden="true"><span></span><b></b></div>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project details">Close <span>×</span></button>
+      <p class="dialog-kicker" data-dialog-category></p>
+      <h2 id="dialog-title" data-dialog-title></h2>
+      <p data-dialog-description></p>
+      <span class="dialog-note">Conceptual study · Not commissioned work</span>
+    </dialog>
+  </body>
+</html>

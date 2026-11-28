@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" fill="none">
+  <defs>
+    <linearGradient id="ribbon" x1="385" y1="609" x2="822" y2="138" gradientUnits="userSpaceOnUse"><stop stop-color="#A71E31"/><stop offset=".4" stop-color="#F04438"/><stop offset=".72" stop-color="#F57C57"/><stop offset="1" stop-color="#F9BE91"/></linearGradient>
+    <filter id="shadow" x="162" y="85" width="873" height="617" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="23"/></filter>
+  </defs>
+  <path fill="#E9E1D6" d="M0 0h1200v740H0z"/>
+  <path d="M71 70h1058v600H71z" stroke="#181614" stroke-opacity=".28"/>
+  <path d="M182 580c113-37 146-139 116-222-28-75-15-155 89-189 103-34 176 50 247 117 91 86 190 94 307-2" stroke="#F04438" stroke-opacity=".17" stroke-width="137" filter="url(#shadow)"/>
+  <path d="M183 563c113-37 146-139 116-222-28-75-15-155 89-189 103-34 176 50 247 117 91 86 190 94 307-2" stroke="url(#ribbon)" stroke-width="82" stroke-linecap="round"/>
+  <path d="M185 535c100-37 124-117 94-193-30-76-13-145 91-174 98-27 159 47 231 111 94 83 195 87 329-8" stroke="#FFE1C8" stroke-opacity=".86" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="184" cy="563" r="10" fill="#181614"/><circle cx="942" cy="267" r="10" fill="#F04438"/>
+  <path d="M94 109h73M94 126h41M1034 605h74M1066 622h42" stroke="#181614" stroke-opacity=".6" stroke-width="2"/>
+  <path d="M95 624h1008" stroke="#181614" stroke-opacity=".2"/>
+</svg>

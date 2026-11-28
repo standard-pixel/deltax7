@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="hero section-dark" id="home" aria-labelledby="hero-title">
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-meta hero-meta-top">
+      <span>AN INDEPENDENT<br>DIGITAL EXPERIMENT</span>
+      <span class="meta-right">N° 006<br>EST. IN POSSIBILITY</span>
+    </div>
+    <div class="scene hero-scene" data-three-scene="hero" aria-label="A floating lavender and chrome abstract sculpture">
+      <div class="scene-fallback hero-fallback" aria-hidden="true"><i></i><b></b><em></em></div>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal-dot"></span> FORM STUDY / 001</p>
+      <h1 id="hero-title" class="hero-title">
+        <span class="title-line">BEYOND</span>
+        <span class="title-line title-line-middle"><i>THE</i> <b>KNOWN</b></span>
+        <span class="title-line title-line-bottom">ORDINARY<span class="period">.</span></span>
+      </h1>
+      <div class="hero-bottom">
+        <p>A digital playground for forms still in the making.<br><span>Purpose: open.</span></p>
+        <a href="#work" class="round-link" data-magnetic data-cursor="SCROLL" aria-label="Scroll to selected studies">
+          <span>SCROLL<br>TO EXPLORE</span><b>↓</b>
+        </a>
+      </div>
+    </div>
+    <div class="hero-stamp" aria-hidden="true"><span>CREATIVE<br>TECHNOLOGY</span><b>∞</b><span>V. 01 — 26</span></div>
+  </section>
+
+  <section class="work-section section-paper" id="work" aria-labelledby="work-title">
+    <div class="section-topline"><span>01 — SELECTED STUDIES</span><span>THREE DIRECTIONS / NO CLIENT WORK</span></div>
+    <div class="work-heading reveal">
+      <h2 id="work-title">Ideas<br><em>in orbit.</em></h2>
+      <p>Three conceptual studies made to explore a visual language. They are starting points, not a record of commissioned projects.</p>
+    </div>
+
+    <div class="project-list">
+      <article class="project project-wide reveal">
+        <button class="project-art art-velvet" type="button" data-project-open data-title="Velvet Machine" data-category="OBJECT STUDY / DIGITAL SCULPTURE" data-description="A soft metallic object study exploring the tension between weight, fluidity, and controlled imperfection." data-cursor="OPEN">
+          <img src="{{ url_for('static', filename='images/projects/velvet-machine.svg') }}" alt="Abstract violet chrome loops floating over a soft lilac field" loading="lazy" width="1200" height="760">
+          <span class="art-index">STUDY Nº 01</span><span class="art-word">VE<span>L</span>VET</span>
+          <span class="art-open" aria-hidden="true">↗</span>
+        </button>
+        <div class="project-caption"><div><span class="project-no">01 /</span><h3>Velvet Machine</h3></div><p>Object study <span>·</span> Digital sculpture</p></div>
+      </article>
+
+      <article class="project project-offset reveal">
+        <button class="project-art art-dayshift" type="button" data-project-open data-title="Dayshift 2088" data-category="SPECULATIVE FUTURES / VISUAL SYSTEM" data-description="A future facing visual system built from hard daylight, modular shapes, and a dose of optimistic color." data-cursor="OPEN">
+          <img src="{{ url_for('static', filename='images/projects/dayshift.svg') }}" alt="Graphic sun, angular geometry, and chartreuse and vermilion shapes" loading="lazy" width="1000" height="1100">
+          <span class="art-index">FIELD NOTES / 2088</span><span class="art-word">DAY<br>SHIFT</span>
+          <span class="art-open" aria-hidden="true">↗</span>
+        </button>
+        <div class="project-caption"><div><span class="project-no">02 /</span><h3>Dayshift 2088</h3></div><p>Speculative futures <span>·</span> Visual system</p></div>
+      </article>
+
+      <article class="project project-last reveal">
+        <button class="project-art art-soft" type="button" data-project-open data-title="Soft Signals" data-category="MOTION LANGUAGE / VISUAL EXPERIMENT" data-description="A small motion language about the quiet moments when a signal becomes a feeling." data-cursor="OPEN">
+          <img src="{{ url_for('static', filename='images/projects/soft-signals.svg') }}" alt="A scarlet ribbon shape and oversized editorial typography on warm ivory" loading="lazy" width="1200" height="740">
+          <span class="art-index">MOTION EXERCISE / 03</span><span class="art-open" aria-hidden="true">↗</span>
+        </button>
+        <div class="project-caption"><div><span class="project-no">03 /</span><h3>Soft Signals</h3></div><p>Motion language <span>·</span> Visual experiment</p></div>
+      </article>
+    </div>
+    <div class="work-endnote"><span>END OF CURRENT STUDIES</span><span>MORE WHEN THERE IS MORE TO SAY →</span></div>
+  </section>
+
+  <section class="play-section" id="playground" aria-labelledby="play-title">
+    <div class="play-topline"><span>02 — THE PLAYGROUND</span><span>INTERACTIVE OBJECT / 001</span></div>
+    <div class="play-intro reveal">
+      <h2 id="play-title">Touch<br>the <i>outside.</i></h2>
+      <p>A study in material and motion. Drag the object, shift its surface, see where it lands.</p>
+    </div>
+    <div class="play-stage reveal">
+      <div class="scene playground-scene" data-three-scene="playground" aria-label="Interactive 3D sculpture. Drag to rotate it.">
+        <div class="scene-fallback play-fallback" aria-hidden="true"><i></i><b></b><em></em><span>DRAG TO ROTATE</span></div>
+      </div>
+      <div class="stage-coordinates" aria-hidden="true"><span>OBJECT 001</span><span>ROTATE / REFLECT / REPEAT</span></div>
+      <div class="stage-controls" role="group" aria-label="Change sculpture material">
+        <button type="button" class="swatch is-active" data-material="lilac" aria-pressed="true"><i></i> LILAC</button>
+        <button type="button" class="swatch" data-material="chrome" aria-pressed="false"><i></i> CHROME</button>
+        <button type="button" class="swatch" data-material="citrus" aria-pressed="false"><i></i> CITRUS</button>
+      </div>
+      <p class="stage-hint" aria-hidden="true">DRAG ON OBJECT TO ROTATE <span>↗</span></p>
+    </div>
+  </section>
+
+  <section class="about-section section-paper" id="about" aria-labelledby="about-title">
+    <div class="section-topline"><span>03 — A NOTE ON THE PROJECT</span><span>STILL TAKING SHAPE</span></div>
+    <div class="about-layout">
+      <div class="about-title-wrap reveal"><span class="about-number">( IX )</span><h2 id="about-title">A place<br>for the <em>not-yet.</em></h2></div>
+      <div class="about-copy reveal"><div class="about-mark" aria-hidden="true">Δ</div><p>DELTAX6 is an independent website project exploring what happens when design, technology, and imagination meet. Its purpose is still open, so this space stays open too.</p><span class="about-detail">NO BIOGRAPHY / NO CLAIMS / JUST A STARTING POINT</span></div>
+    </div>
+  </section>
+
+  <section class="contact-section section-dark" id="contact" aria-labelledby="contact-title">
+    <div class="section-topline"><span>04 — NEXT, IF THERE IS A NEXT</span><span>CONTACT / INQUIRIES OPEN</span></div>
+    <div class="contact-content reveal">
+      <p class="eyebrow">OPEN ENDED / READY WHEN YOU ARE</p>
+      <h2 id="contact-title">Have an<br><i>idea?</i></h2>
+      <div class="contact-bottom">
+        <p>Have an idea? Reach out by email or WhatsApp and let’s start a conversation.</p>
+        <div class="contact-destinations" aria-label="Contact destinations">
+          <div class="contact-destination">
+            <span class="contact-destination-label">EMAIL</span>
+            <a class="contact-destination-value" href="mailto:tellahian@gmail.com" data-magnetic>tellahian@gmail.com <span>↗</span></a>
+          </div>
+          <div class="contact-destination">
+            <span class="contact-destination-label">WHATSAPP</span>
+            <span class="whatsapp-number">+254 769 706 921</span>
+            <a class="whatsapp-button" href="https://wa.me/254769706921?text=Hello%2C%20I%20came%20across%20your%20website%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Message on WhatsApp <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-orbit" aria-hidden="true"><i></i><b></b><span>LET'S SEE<br>WHAT HAPPENS</span></div>
+  </section>
+{% endblock %}
